@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:latest
+    ports:
+      - "5434:5432"
+    environment:
+      - POSTGRES_DB=gatorcli
+      - POSTGRES_USER=gatorcli
+      - POSTGRES_PASSWORD=gatorcli
